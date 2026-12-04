@@ -1,0 +1,25 @@
+# Samples excluded from the GitHub repository because their archive exceeded the
+# size cap (MAX_SAMPLE_MB). They remain available in S3 and listed in the manifest.
+# Format: <sample path>	<archive size in bytes>
+malicious_intent/specwithcode/1.0.422/2026-11-24-specwithcode-v1.0.422.zip	106350630
+malicious_intent/specwithcode/1.0.423/2026-11-24-specwithcode-v1.0.423.zip	106355902
+malicious_intent/specwithcode/1.0.424/2026-11-24-specwithcode-v1.0.424.zip	106358659
+malicious_intent/specwithcode/1.0.431/2026-11-25-specwithcode-v1.0.431.zip	106448601
+malicious_intent/specwithcode/1.0.425/2026-11-24-specwithcode-v1.0.425.zip	106431634
+malicious_intent/specwithcode/1.0.430/2026-11-25-specwithcode-v1.0.430.zip	106448117
+malicious_intent/specwithcode/1.0.432/2026-11-25-specwithcode-v1.0.432.zip	106451067
+malicious_intent/specwithcode/1.0.442/2026-11-26-specwithcode-v1.0.442.zip	106635834
+malicious_intent/specwithcode/1.0.452/2026-11-27-specwithcode-v1.0.452.zip	107650959
+malicious_intent/specwithcode/1.0.454/2026-11-27-specwithcode-v1.0.454.zip	107653663
+malicious_intent/specwithcode/1.0.459/2026-11-28-specwithcode-v1.0.459.zip	107660274
+malicious_intent/specwithcode/1.0.460/2026-11-28-specwithcode-v1.0.460.zip	107661747
+malicious_intent/specwithcode/1.0.463/2026-11-28-specwithcode-v1.0.463.zip	107822398
+malicious_intent/specwithcode/1.0.466/2026-11-28-specwithcode-v1.0.466.zip	107842121
+malicious_intent/specwithcode/1.0.470/2026-11-29-specwithcode-v1.0.470.zip	107885688
+malicious_intent/specwithcode/1.0.465/2026-11-28-specwithcode-v1.0.465.zip	107837015
+malicious_intent/specwithcode/1.0.472/2026-11-29-specwithcode-v1.0.472.zip	107971544
+malicious_intent/specwithcode/1.0.473/2026-11-29-specwithcode-v1.0.473.zip	107977292
+malicious_intent/specwithcode/1.1.12/2026-12-01-specwithcode-v1.1.12.zip	108090824
+malicious_intent/specwithcode/1.1.15/2026-12-01-specwithcode-v1.1.15.zip	108097535
+malicious_intent/specwithcode/1.1.21/2026-12-03-specwithcode-v1.1.21.zip	108102432
+malicious_intent/linersh-win32-x64/1.1.3/2026-10-21-linersh-win32-x64-v1.1.3.zip	114707805
