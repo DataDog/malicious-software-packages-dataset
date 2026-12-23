@@ -1168,6 +1168,9 @@
     "pyloy": null,
     "pymatcha": null,
     "pymatematics": null,
+    "pymilvus": [
+        "3.0.6"
+    ],
     "pymulticolor": null,
     "pynalc": null,
     "pyobfexecute": null,
